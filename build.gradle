@@ -1,0 +1,8 @@
+plugins { id 'java' }
+group = 'org.sticksandstones'
+version = '1.0.0'
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+dependencies { compileOnly fileTree('deps/compile') { include '**/*.jar' } }
+tasks.withType(JavaCompile).configureEach { options.release = 25; options.encoding = 'UTF-8'; options.compilerArgs += ['-proc:none'] }
+tasks.withType(AbstractArchiveTask).configureEach { preserveFileTimestamps = false; reproducibleFileOrder = true }
+tasks.jar { archiveBaseName = 'saschat'; from('LICENSE') { into 'META-INF' } }

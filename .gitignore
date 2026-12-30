@@ -1,0 +1,14 @@
+.gradle/
+.gradle-home/
+build/
+deps/
+release/
+test-environments/
+test-results/
+*.download
+*.log
+*.local
+.env
+.env.*
+.idea/
+.vscode/
