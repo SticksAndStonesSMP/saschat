@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "saschat_test_probe",
+  "version": "1.0.0",
+  "name": "SASChat isolated test probe (NOT FOR PRODUCTION)",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "org.sticksandstones.saschat.test.TestProbe"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-lifecycle-events-v1": "*"
+  }
+}
